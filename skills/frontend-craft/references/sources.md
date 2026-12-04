@@ -103,3 +103,7 @@ API 文档用于核对机制。输入法保护时间、跟随距离、分栏比�
 - [Neo Mirai 实装记录](https://impeccable.style/cases/neo-mirai/)。参考设计图、浏览器修正与复验流程。
 - [GitHub Actions 运行图](https://docs.github.com/en/actions/how-tos/monitor-workflows/use-the-visualization-graph) 与 [W3C 动效控制](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html)。参考执行实例状态及持续动效控制。
 - [OpenAI 技能评测](https://developers.openai.com/blog/eval-skills) 与 [Impeccable 同题样例](https://impeccable.style/gallery/)。参考同输入验证技能改变后的实际产出。
+
+## 已有页面的视觉审查（0.6.1 增补）
+
+- [Unslop 技能源码](https://github.com/heydamir/unslop/blob/main/skills/unslop/SKILL.md) 与 [问题索引](https://github.com/heydamir/unslop/blob/main/skills/unslop/references/signs.md)。作者 Damir Sokolovsky，CC BY 4.0。参考实际画面定位问题、按严重程度打磨、从产品中提炼视觉重心的做法，并按本技能的项目规范优先级改写。

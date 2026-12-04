@@ -1,9 +1,9 @@
 ---
 name: frontend-craft
-description: "制作或迭代企业 Agent 工作台、后台和通用产品前端，建立一致的视觉与交互并按范围验收。Vue 3 新项目默认使用 Element Plus，既有项目优先沿用当前技术栈。纯后端任务不使用。"
+description: "制作或迭代企业 Agent 工作台、后台和通用产品前端，按任务审查或打磨已有界面，建立一致的视觉与交互并按范围验收。Vue 3 新项目默认使用 Element Plus，既有项目优先沿用当前技术栈。纯后端任务不使用。"
 ---
 
-<!-- 版本 0.6.0（2026-12-04）。版本记录见 CHANGELOG.md，来源见 references/sources.md。 -->
+<!-- 版本 0.6.1（2026-12-04）。版本记录见 CHANGELOG.md，来源见 references/sources.md。 -->
 
 # 高质感前端制作（v2 · Element Plus 增强版）
 
@@ -52,6 +52,7 @@ description: "制作或迭代企业 Agent 工作台、后台和通用产品前�
 | --- | --- |
 | Element Plus 组件选型、Token 覆盖、按需加载与禁补丁 | [Element Plus 选型与工程规范](references/element-plus.md) |
 | 页面构图、信息密度、导航载体与任务路径 | [排版密度、跳入深度与反模板化](references/layout-density-navigation.md) |
+| 已有页面的视觉审查、打磨或去模板化 | [按影响审查和打磨](references/layout-density-navigation.md#已有页面的视觉审查与打磨) |
 | 流程定义、数据血缘或运行监控 | [流程定义与执行图](references/electric-flow-diagrams.md) |
 | 提示、确认、弹窗、侧边编辑、系统通知 | [弹层与反馈](references/overlays.md) |
 | 字段、选择、校验、提交、分步填写 | [表单与选择](references/forms.md) |
@@ -94,6 +95,8 @@ description: "制作或迭代企业 Agent 工作台、后台和通用产品前�
 [排版与导航参考](references/layout-density-navigation.md) 提供密度和路径的起点。按任务选载体：快速查看可用侧栏，经常来回比较或需要同时看列表时优先考虑分栏，专注决策用弹窗，复杂编辑、可分享详情及需独立访问的子对象可以使用页面。按关键路径验证直达性、分享和返回恢复。60-30-10、3–5 个 KPI、5–8 列和三层导航可当作审视初稿的提示，避免为满足数字隐藏必要比较字段或牺牲独立链接。
 
 针对当前项目做反模板化自检。删减无用装饰，保持可见表单标签、清晰对比和操作可辨认；品牌有依据的表现按项目规范执行。
+
+评审或打磨已有页面时，以实际画面为依据，按「位置、现象、对用户的影响、最小修法」记录有证据的问题。先处理妨碍阅读和操作的项，再按影响决定局部修整或较大改版。审查交付发现与证据，执行打磨按已授权范围推进。细则见 [已有页面的视觉审查与打磨](references/layout-density-navigation.md#已有页面的视觉审查与打磨)。
 
 ### 流程定义与执行图
 
