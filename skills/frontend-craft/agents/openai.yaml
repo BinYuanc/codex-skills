@@ -1,0 +1,4 @@
+interface:
+  display_name: "高质感前端制作"
+  short_description: "企业工作台与产品前端制作，含 Element Plus 选型、交互和按范围验收"
+  default_prompt: "使用 $frontend-craft 按项目设计规范和既有技术栈制作可运行的产品前端，保持视觉与交互一致，并按本轮范围验证。"
