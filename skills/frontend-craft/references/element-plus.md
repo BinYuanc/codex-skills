@@ -19,7 +19,7 @@ Vue 3 前端项目默认从 **Element Plus** 选用基础与业务交互组件�
 | 区域/全局持续提示 | `el-alert` | 放在受影响区块附近，不把所有提示硬顶在页面最上方 |
 | 紧邻单触发器的轻量确认 | `el-popconfirm` | 写明具体动作与对象，不用“确定/取消”空泛文案 |
 | 集中决策 / 小任务表单 / 不可逆确认 | `el-dialog` / `ElMessageBox` | 编辑态默认 `:close-on-click-modal="false"` 防误触丢稿；配合 `destroy-on-close` 避免脏状态残留 |
-| 保留列表上下文的详情查看与编辑 | `el-drawer` | 替代深层路由跳转的首选；宽度按内容选 480–720px，关闭后恢复原列表焦点 |
+| 保留列表上下文的详情查看与编辑 | `el-drawer` 或分栏 | 快速查看和轻量编辑可使用抽屉；反复查看或对照时优先考虑保持列表可见的分栏。关闭后恢复必要焦点 |
 | 表单与校验 | `el-form` + `el-form-item` | 保留可见 `label`，合理用 `label-position="top"` 应对中英混排或窄抽屉；校验使用官方 `rules` 与 `scroll-to-error` |
 | 单选 / 少量互斥切换 | `el-radio-group` / `el-segmented` | 2–5 个视图或模式切换优先 `el-segmented`，表单互斥项用 `el-radio-group` |
 | 多选 / 开关 | `el-checkbox-group` / `el-switch` | 即时生效用 `el-switch` 并绑 `:loading` 与 `:before-change`；需提交生效用 `el-checkbox` |
@@ -29,7 +29,7 @@ Vue 3 前端项目默认从 **Element Plus** 选用基础与业务交互组件�
 | 分页 | `el-pagination` | 筛选/排序变化时重置 `current-page = 1`；总数未知时不编造总条数 |
 | 树形目录 / 权限 / 组织 | `el-tree` / `el-tree-v2` | 明确 `node-key` 与搜索过滤，超大树用 `el-tree-v2` |
 | 只读详情键值展示 | `el-descriptions` | 比手写两栏 div 更齐整，配合 `el-tag` 展示状态 |
-| 模块导航 / 页内视图 / 路径 | `el-menu` / `el-tabs` / `el-breadcrumb` | 侧栏用 `el-menu`（可折叠），二级视图用 `el-tabs`，L3 详情必配 `el-breadcrumb` |
+| 模块导航 / 页内视图 / 路径 | `el-menu` / `el-tabs` / `el-breadcrumb` | 按项目既有导航使用；需要说明独立详情的路径时使用面包屑 |
 | 状态与加载兜底 | `el-skeleton` / `el-empty` / `el-result` / `el-tag` | 首次加载用 `el-skeleton` 占位防 CLS；空态按原因配不同文案与操作槽位 |
 | 全局语言 / 密度 / 弹窗上限 | `el-config-provider` | 根部统一配置 `:locale="zhCn"`、`:size`（对应密度档位）与 `:message="{ max: 3 }"` |
 

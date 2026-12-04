@@ -95,3 +95,11 @@ API 文档用于核对机制。输入法保护时间、跟随距离、分栏比�
 - **antfu/skills**：[antfu/skills](https://github.com/antfu/skills) — 吸收紧贴 Vue 3 Composition API / TypeScript 官方真实 API、杜绝幻觉 props 与偏离框架习惯的工程纪律。
 - **企业 SaaS 信息密度与导航深度最佳实践**：吸收 60-30-10 运营工作台重心、首屏认知预算（3–5 KPI / 5–8 默认列）、最大路由跳入深度 ≤ 3 层（L1→L2→L3）与 1–2 次点击直达原则。
 
+
+## 项目设计来源、真实页面与版本评测（0.6.0 增补）
+
+- [Impeccable 项目设计上下文](https://github.com/pbakaus/impeccable#how-it-works) 与 [Google DESIGN.md](https://github.com/google-labs-code/design.md#the-specification)。参考持续复用项目设计来源的方式。
+- [Cloudscape 分栏对照演示](https://cloudscape.design/examples/react/split-panel-comparison.html)。通过同屏对照减少反复切换。
+- [Neo Mirai 实装记录](https://impeccable.style/cases/neo-mirai/)。参考设计图、浏览器修正与复验流程。
+- [GitHub Actions 运行图](https://docs.github.com/en/actions/how-tos/monitor-workflows/use-the-visualization-graph) 与 [W3C 动效控制](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html)。参考执行实例状态及持续动效控制。
+- [OpenAI 技能评测](https://developers.openai.com/blog/eval-skills) 与 [Impeccable 同题样例](https://impeccable.style/gallery/)。参考同输入验证技能改变后的实际产出。

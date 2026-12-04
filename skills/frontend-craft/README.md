@@ -2,14 +2,14 @@
 
 基于 `frontend-craft`（v0.4.3）创建的增强副本，吸收全网主流前端设计/工程 Skill 优点，面向 **Vue 3 + Element Plus** 企业级与通用产品前端开发。
 
-- 版本：0.5.0-v2（2026-12-04）
+- 版本：0.6.0（2026-12-04）
 - 安装位置：`~/.codex/skills/frontend-craft`
 - 调用：`使用 $frontend-craft，……`
 - 核心增强：
   1. **组件选型锁定 Element Plus**：默认从 Element Plus 选型，规范 `--el-*` Token 定制、按需加载与禁 `:deep()`/`!important` 补丁。
-  2. **流程图统一制作为电流图**：原生 SVG（`pathLength="100"`）或 Vue Flow 电流脉冲连线，支持状态熔断与 `prefers-reduced-motion` 降级。
-  3. **排版信息密度与跳入深度约束**：明确三档密度、60-30-10 布局重心、首屏认知上限、路由跳入深度 ≤ 3 层与 1–2 次点击直达。
-  4. **工程红线与反 AI 模板化**：动工前明确边界、最小实现最优效果、严禁样式/逻辑打补丁，融合两段式轻量规划与 Anti-Slop 规则。
+  2. **流程定义与运行图**：静态拓扑表达依赖，运行图按实际执行状态呈现，按需使用电流动效。
+  3. **用户任务驱动的布局**：按真实任务决定核心对象、密度、导航载体与恢复方式。
+  4. **可追溯的设计与验收**：按项目规范取值，参考驱动的页面对照实际画面，并走查关键操作及恢复路径。
 
 ## 结构
 
@@ -24,8 +24,8 @@ frontend-craft/
 │   └── mock-adapter.js                     有限可运行演示 adapter，非强制协议
 ├── references/
 │   ├── element-plus.md                     [新增] Element Plus 组件选型、Token 与无补丁工程规范
-│   ├── electric-flow-diagrams.md           [新增] 流程图电流图视觉、状态语义与最小实现规范
-│   ├── layout-density-navigation.md        [新增] 一页信息密度、≤3 层跳入深度与反 AI 模板化
+│   ├── electric-flow-diagrams.md            流程定义、执行状态与电流动效
+│   ├── layout-density-navigation.md        任务布局、导航载体与视觉定调
 │   ├── overlays.md                         弹层与反馈选型
 │   ├── forms.md                            表单与选择
 │   ├── data-lists.md                       列表、表格与批量操作

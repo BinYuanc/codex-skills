@@ -116,12 +116,12 @@
 - 修法：回到根因修复——优先用 Element Plus 官方 props/slots 与 `--el-*` CSS 变量、语义 Token 和单一事实来源状态管理，删去补丁代码。
 - 检查：A4、`references/element-plus.md`
 
-## AP-17 信息过载、深层路由套娃与 AI 模板化
+## AP-17 信息过载与任务路径绕行
 
-- 症状：首屏铺满 8+ 等大 KPI 卡片墙或 12+ 默认表格列、页面路由跳入超过 3 层（列表→详情→子详情→编辑页）、整页充斥无品牌依据的紫粉渐变、Emoji 充当业务图标、全大写眉标刷屏或纯 placeholder 替代可见 label。
-- 为什么错：认知噪音极高、操作上下文反复丢失，且呈现明显的廉价 AI 模板感。
-- 修法：严格按 `references/layout-density-navigation.md` 选定密度档位，首屏 KPI 控制在 3–5 项、表格默认 5–8 列、路由深度 ≤ 3 层（用 `el-drawer` / 分栏就地承载详情），动工前做两段式反平庸自检。
-- 检查：A5、`references/layout-density-navigation.md`
+- 症状：无关摘要挤占作业区，比较需要的字段藏进多个弹层，详情返回后要重复查找，或为了固定列数、层数牺牲任务。
+- 为什么错：用户要反复切换和重建上下文，工作效率下降。
+- 修法：按真实任务选择密度与载体，比较保留共同字段和上下文，必要详情可直接打开；在目标窗口用真实数据走一遍主要路径。
+- 检查：A5、[排版与导航](layout-density-navigation.md)
 
 ## AP-18 重造 Element Plus 原语或混用多套 UI 库
 
@@ -130,12 +130,12 @@
 - 修法：常规交互原语一律从 Element Plus 选型并按需引入，按 `references/element-plus.md` 统一映射。
 - 检查：A4、`references/element-plus.md`
 
-## AP-19 静态死板流程图或无节制全屏发光
+## AP-19 流程图误示运行状态
 
-- 症状：展示工作流/编排链路时只画静态灰线看不出方向与活跃状态，或者为几十条连线全部叠加高半径 `drop-shadow` / `feGaussianBlur` 导致掉帧，且未处理 `prefers-reduced-motion` 与失败熔断断电。
-- 为什么错：用户无法一眼判断当前执行到哪一步、哪里被阻塞，同时引发 GPU 卡顿与无障碍退化。
-- 修法：按 `references/electric-flow-diagrams.md` 制作为电流图——原生 SVG `pathLength="100"` 或 Vue Flow 脉冲边，仅活跃通路流动发光，失败时下游断电，减少动态效果下保留静态高亮与方向箭头。
-- 检查：B8、`references/electric-flow-diagrams.md`
+- 症状：静态流程默认流动、失败后的独立分支被画成静止，或动画停止后看不出方向和状态。
+- 为什么错：用户会误判运行进度、受影响范围和可处理对象。
+- 修法：定义图表明拓扑，执行图读取具体运行状态；给持续动画静止阅读选项，文字和方向在静止时依然可读。
+- 检查：B8、[流程定义与执行图](electric-flow-diagrams.md)
 
 ## 回填规则
 
